@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joke Generator</title>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta http-equiv="X-UA-Compatible" content="IE=7" />
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <link rel="shortcut icon" href="image.png" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="image.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="container">
+      <h1 class="header">Joke Generator</h1>
+
+      <div class="joke-box">
+        <p id="show">Click the button to get an amazing joke</p>
+        <div class="action-row">
+          <button
+            type="button"
+            id="copyBtn"
+            class="copy-btn"
+            aria-label="Copy joke"
+          >
+            Copy
+          </button>
+          <button
+            type="button"
+            id="speakBtn"
+            class="copy-btn speak-btn"
+            aria-label="Speak joke"
+          >
+            Speak
+          </button>
+        </div>
+      </div>
+
+      <div class="select">
+        <select id="category" class="category">
+          <option value="Any">Any</option>
+          <option value="Programming">Programming</option>
+          <option value="Misc">Misc</option>
+          <option value="Dark">Dark</option>
+          <option value="Christmas">Christmas</option>
+          <option value="Pun">Pun</option>
+          <option value="Spooky">Spooky</option>
+        </select>
+      </div>
+      <button id="btn" class="btn">Get Joke</button>
+      <p id="Notice"></p>
+      <div class="footer">
+        <p>Click here to send <a href="#" id="ShowFeedback">Feedback</a></p>
+        <p>&copy; Copyright <span id="years"></span> Joke Generator</p>
+        <p>Created by SoloDev</p>
+      </div>
+    </div>
+    <div class="footer-wrapper" id="feedback">
+      <div class="feedback">
+        <div class="head">
+          <h1>Joke <span>Generator</span></h1>
+          <div class="cancle">
+            <span id="cancle" onclick="Cancle()">X</span>
+          </div>
+          <p>
+            Joke Generator <br />
+            <span class="about">What did you think about this website</span>
+          </p>
+        </div>
+        <div class="input-section">
+          <form action="#" onsubmit="return SEndFeedback();">
+            <input
+              type="text"
+              name=""
+              id="feedb"
+              required
+              placeholder="Enter Your Feedback"
+              class="input-field"
+            />
+            <input type="submit" value="Send" class="btn" id="Sendbtn" />
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
